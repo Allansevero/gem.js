@@ -1,0 +1,26 @@
+/* Arquivo: frontend/src/index.css (VERSÃO CORRIGIDA) */
+
+/* Definindo nossa paleta de cores como variáveis para fácil manutenção */
+:root {
+  --background-dark: #0b141a;
+  --background-default: #111b21;
+  --background-hover: #202c33;
+  --background-active: #2a3942;
+  --primary-accent: #00a884;
+  --text-primary: #e4e6eb;
+  --text-secondary: #8696a0;
+  --border-color: rgba(134, 150, 160, 0.15);
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  /* Aplicando nossas cores globais */
+  background-color: var(--background-default);
+  color: var(--text-primary);
+}

@@ -1,0 +1,157 @@
+/* Arquivo: frontend/src/App.css (VERSÃO REFINADA) */
+
+.app-container {
+  display: flex;
+  height: 100vh;
+  background-color: var(--background-default);
+}
+
+/* Colunas Principais */
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid var(--border-color);
+}
+
+.sessions-sidebar {
+  width: 70px;
+  align-items: center;
+  padding-top: 10px;
+  position: relative;
+  background-color: var(--background-default);
+}
+
+.conversations-sidebar {
+  width: 350px;
+  background-color: var(--background-default);
+}
+
+.chat-window {
+  flex-grow: 1;
+  background-color: var(--background-dark); /* Fundo da conversa um pouco mais escuro */
+}
+
+/* Componentes da Sidebar de Sessões */
+.session-icon {
+  width: 50px;
+  height: 50px;
+  background-color: var(--background-active);
+  border-radius: 50%;
+  margin-bottom: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  font-size: 12px;
+  border: 2px solid transparent;
+  transition: all 0.2s ease-in-out;
+}
+
+.session-icon:hover {
+    background-color: var(--primary-accent);
+}
+
+.session-icon.active {
+  border: 2px solid var(--primary-accent);
+  box-shadow: 0 0 10px var(--primary-accent);
+}
+
+.add-session-btn {
+  position: absolute;
+  bottom: 20px;
+  width: 50px;
+  height: 50px;
+  background-color: var(--primary-accent);
+  color: white;
+  border: none;
+  border-radius: 50%;
+  font-size: 36px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-bottom: 5px;
+}
+
+/* Lista de conversas */
+.conversation-header {
+  padding: 10px 15px;
+  background-color: var(--background-hover);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.conversation-list {
+  overflow-y: auto;
+  flex-grow: 1;
+}
+
+.conversation-item {
+  display: flex;
+  align-items: center;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.conversation-item:hover {
+  background-color: var(--background-hover);
+}
+
+.conversation-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.conversation-name {
+  font-weight: bold;
+  color: var(--text-primary);
+}
+
+/* Mensagem de boas-vindas na janela de chat */
+.welcome-message {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  color: var(--text-secondary);
+  font-size: 20px;
+}
+
+/* Modal do QR Code */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background-color: var(--background-active);
+  padding: 30px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.modal-content img {
+  width: 300px;
+  height: 300px;
+}
+
+.logs-container {
+  max-height: 100px;
+  overflow-y: auto;
+  text-align: left;
+  background-color: var(--background-default);
+  padding: 10px;
+  margin-top: 15px;
+  border-radius: 5px;
+  font-size: 12px;
+}
